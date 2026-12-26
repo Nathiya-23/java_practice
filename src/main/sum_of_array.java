@@ -1,0 +1,27 @@
+package array_number;
+
+public class sum_of_array {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+
+
+		        int arr[] = {10, 20, 30, 40, 50};
+
+		        int sum = 0;
+		        double average;
+
+		        for(int i = 0; i < arr.length; i++) {
+
+		            sum = sum + arr[i];
+
+		        }
+
+		        average = (double) sum / arr.length;
+
+		        System.out.println("Sum: " + sum);
+		        System.out.println("Average: " + average);
+
+	}
+
+}
