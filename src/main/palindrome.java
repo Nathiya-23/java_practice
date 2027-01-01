@@ -1,28 +1,25 @@
-package main;
-import java.util.*;
+package digit_extraction;
 
 public class palindrome {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		Scanner sc=new Scanner(System.in);
-		int n =sc.nextInt();
+		int n=12145;
 		int temp=n;
 		int rev=0;
 		while(n!=0) {
-			int rem=n%10;
-			rev=rev*10+rem;
+			int digit=n%10;
+			rev=rev*10+digit;
 			n=n/10;
 			
-			
 		}
-		if(temp==rev) {
-			System.out.print("palindrome");
+		if(rev==temp) {
+			System.out.println("palindrome");
 		}
 		else {
-			System.out.print("not palindrome");
+			System.out.println("Not palindrome");
+			
 		}
-		
 
 	}
 
